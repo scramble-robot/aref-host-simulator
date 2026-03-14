@@ -27,8 +27,8 @@ static constexpr uint16_t TEAM_COLORS[] = {
 static constexpr uint16_t ALLIANCE_COLORS[] = {
   0x01,
   0x03,
-  0x01,
-  0x03,
+  0x05,
+  0x04,
   0x01,
   0x03
 };
